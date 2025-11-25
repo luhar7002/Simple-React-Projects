@@ -1,0 +1,27 @@
+.heading{
+    color: green;
+}
+.slogan{
+    color: brown;
+}
+.code{
+    color: blueviolet;
+}
+.error{
+    color: red;
+}
+.student table {
+    border: 1px solid black;
+    width: 300px;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+}
+.student table td , 
+.student table th{
+    align-items: left;
+    padding: 5px 10px;
+    border: 1px solid black;
+}
+.student table th{
+    width: 100px;
+}
